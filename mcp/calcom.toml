@@ -1,0 +1,6 @@
+name = "Cal.com"
+description = "Cal.com's official remote MCP server — inspect availability, manage event types, and list or schedule bookings."
+
+[transport]
+kind = "http"
+url = "https://mcp.cal.com/mcp"
