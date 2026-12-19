@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Cal.com webhook deliveries, verifies X-Cal-Signature-256 (HMAC-SHA256), emits calcom.<trigger_event> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "calcom-webhook.ts"
+
+[extra]
+webhook_secret_env = "CALCOM_WEBHOOK_SECRET"
+agent = ""
+events = "booking_created,booking_rescheduled,booking_cancelled"
+emit_events = "true"
